@@ -1,8 +1,6 @@
 import { Router } from "express";
 // import { scrapeReels } from "../scraper.js";
 import { scrapeReels } from "../controller/scrapeReels.js";
-
-
 const router = Router();
 router.get("/", async (req, res) => {
   res.status(200).json("wellcome to ReelScrapper")
